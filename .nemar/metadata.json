@@ -1,0 +1,73 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Kolby Brink": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.24986436.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.6084/m9.figshare.24986436",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1073/pnas.2400687121",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001034",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001034",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Fractal-HKB-Code-and-Data",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "407 KB (5 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "A BIDS-formatted functional near-infrared spectroscopy (fNIRS) dataset with accompanying code and data from a study of bimanual coordination using fractal (pink noise) timing cues. It was converted from the original figshare release for open sharing on NEMAR. The associated publication reports that pink noise promotes sooner state transitions during bimanual coordination.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "bimanual coordination"
+    },
+    {
+      "term": "pink noise"
+    },
+    {
+      "term": "fractal timing"
+    },
+    {
+      "term": "state transitions"
+    },
+    {
+      "term": "motor control"
+    }
+  ],
+  "source_hash": "3f8a34aec35847bb43b8b3ac4294691bdaef1204f9dc5802d6b1aec29115ab0d"
+}
