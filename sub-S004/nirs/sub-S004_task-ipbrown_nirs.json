@@ -1,0 +1,9 @@
+{
+  "TaskName": "ipbrown",
+  "SamplingFrequency": 10.1725,
+  "NIRSChannelCount": 4,
+  "NIRSSourceOptodeCount": 2,
+  "NIRSDetectorOptodeCount": 2,
+  "RecordingDuration": 109.707,
+  "RecordingType": "continuous"
+}

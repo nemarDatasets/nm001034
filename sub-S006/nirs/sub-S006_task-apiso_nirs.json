@@ -1,0 +1,9 @@
+{
+  "TaskName": "apiso",
+  "SamplingFrequency": 10.1725,
+  "NIRSChannelCount": 4,
+  "NIRSSourceOptodeCount": 2,
+  "NIRSDetectorOptodeCount": 2,
+  "RecordingDuration": 111.28,
+  "RecordingType": "continuous"
+}

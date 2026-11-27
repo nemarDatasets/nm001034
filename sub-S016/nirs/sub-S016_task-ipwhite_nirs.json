@@ -1,0 +1,9 @@
+{
+  "TaskName": "ipwhite",
+  "SamplingFrequency": 10.1725,
+  "NIRSChannelCount": 4,
+  "NIRSSourceOptodeCount": 2,
+  "NIRSDetectorOptodeCount": 2,
+  "RecordingDuration": 104.104,
+  "RecordingType": "continuous"
+}

@@ -1,0 +1,9 @@
+{
+  "TaskName": "apwhite",
+  "SamplingFrequency": 10.1725,
+  "NIRSChannelCount": 4,
+  "NIRSSourceOptodeCount": 2,
+  "NIRSDetectorOptodeCount": 2,
+  "RecordingDuration": 110.985,
+  "RecordingType": "continuous"
+}

@@ -1,0 +1,5 @@
+name	type	source	detector	wavelength_nominal	units	status
+S1_D1 hbo	NIRSCWHBO	S1	D1	n/a	n/a	good
+S1_D1 hbr	NIRSCWHBR	S1	D1	n/a	n/a	good
+S2_D2 hbo	NIRSCWHBO	S2	D2	n/a	n/a	good
+S2_D2 hbr	NIRSCWHBR	S2	D2	n/a	n/a	good
