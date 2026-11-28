@@ -5,5 +5,6 @@
   "NIRSSourceOptodeCount": 2,
   "NIRSDetectorOptodeCount": 2,
   "RecordingDuration": 112.46,
-  "RecordingType": "continuous"
+  "RecordingType": "continuous",
+  "SNIRFContainerNotes": "/nirs/probe/wavelengths holds [0, 0]. The source does not state the wavelengths. The two zeros are a placeholder, not acquisition values; they are present only because some readers (for example mne.io.read_raw_snirf) require the field before they open a file of concentrations. Optode positions are not given by the source and are stored as NaN in the SNIRF probe."
 }

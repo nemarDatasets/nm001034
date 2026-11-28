@@ -41,5 +41,8 @@ NEMAR BIDS-NIRS copy of a public data release (figshare 24986436), converted to 
 ## Conversion notes
 
 - The table was split by ID, Phase and Noise and written to SNIRF as processed HbO/HbR (dataType 99999); values are unchanged.
-- No wavelengths are stored in the SNIRF files because the release holds concentrations, not intensities; readers that require wavelengths (for example mne.io.read_raw_snirf) will not open them, h5py or a SNIRF library will.
 - Acquisition dates are not kept (SNIRF MeasurementDate is the placeholder 1900-01-01).
+## SNIRF container notes
+- `/nirs/probe/wavelengths` holds `[0, 0]`. The source does not state the wavelengths. The two zeros are a placeholder, not acquisition values; they are present only because some readers (for example `mne.io.read_raw_snirf`) require the field before they open a file of concentrations.
+- Optode positions are not given by the source and are stored as NaN in the SNIRF probe.
+- All 120 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
