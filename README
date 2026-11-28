@@ -1,13 +1,45 @@
 # Fractal-HKB-Code-and-Data
 
-BIDS-formatted FNIRS dataset prepared for open release on NEMAR under **CC-BY-4.0**.
+NEMAR BIDS-NIRS copy of a public data release (figshare 24986436), converted to SNIRF. Please cite the original release and paper.
 
-## Source & Attribution
+## Dataset type: derivative
 
-- **Source URL:** https://doi.org/10.6084/m9.figshare.24986436
-- **Source DOI:** 10.6084/m9.figshare.24986436.v1
-- **License:** CC-BY-4.0
+- The release holds region-averaged HbO/HbR time series in one table (all_hemoglobin_data.csv), not raw intensities and not single channels.
+- dataset_description.json therefore says DatasetType "derivative".
 
-## Ethics Approval
+## Processing applied before release (as described by the source)
 
-> The study received approval from the Institutional Review Board at the University of Nebraska Medical Center, and all participants provided written informed consent before participation. (pmc_efetch:PMC11294992 (doi:10.1073/pnas.2400687121))
+- From the figshare record: "Pre SMA (hbo): Oxygenated hemoglobin data in the anterior supplementary motor area (channels in ROI averaged together)"; the other three columns are described the same way (Pre SMA hbr, SMA Proper hbo, SMA Proper hbr).
+- The record does not describe how the concentrations were computed (filtering, motion correction, conversion). The paper notes that for its figures the average of the first ~8 to 10 s before the trial was subtracted; the released columns are not baseline-subtracted by this copy.
+
+## Contents of this copy
+
+- 120 recordings from 15 participant IDs (S001...): one per participant and condition (8 conditions = initial phase AP/IP x metronome noise BROWN/ISO/PINK/WHITE), each about 100 to 160 s at about 10.17 Hz.
+- BIDS task labels are the release's Phase and Noise values joined (for example `apbrown`). events.tsv holds the release's Epoch column: `baseline` (epoch 0), `freq_epoch_1..8`, `post_rest` (epoch 9); these three names were chosen for this copy.
+- Not included: the kinematic table (All_Hand_Position_Data.csv), simulated_data.csv and the R scripts.
+
+## Channels, optodes and units
+
+- Four signals per recording: Pre-SMA HbO, Pre-SMA HbR, SMA-Proper HbO, SMA-Proper HbR. Each is an average over several channels of a region, so there is no source-detector pair. They are written as S1_D1 (Pre-SMA) and S2_D2 (SMA Proper); S<k>/D<k> are placeholder labels, not physical optodes, and the optode counts in the sidecars (2/2) count placeholders.
+- optodes.tsv coordinates are n/a.
+- Units: not stated by the release; channels.tsv units are n/a.
+
+## Source and licence
+
+- Repository: figshare, https://doi.org/10.6084/m9.figshare.24986436 ("Fractal-HKB-Code-and-Data"), creator Kolby Brink
+- Licence stated by figshare: CC BY 4.0
+- Associated paper: doi:10.1073/pnas.2400687121
+
+## Ethics
+
+- "The study received approval from the Institutional Review Board at the University of Nebraska Medical Center, and all participants provided written informed consent before participation." (paper, Methods)
+
+## Not stated by the source / not in the release
+
+- Device, wavelengths, optode layout, channel-to-region assignment and units are not in the release files.
+
+## Conversion notes
+
+- The table was split by ID, Phase and Noise and written to SNIRF as processed HbO/HbR (dataType 99999); values are unchanged.
+- No wavelengths are stored in the SNIRF files because the release holds concentrations, not intensities; readers that require wavelengths (for example mne.io.read_raw_snirf) will not open them, h5py or a SNIRF library will.
+- Acquisition dates are not kept (SNIRF MeasurementDate is the placeholder 1900-01-01).

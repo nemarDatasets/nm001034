@@ -1,2 +1,5 @@
+1.0.1 2026-11-28
+  - DatasetType set to derivative: the release holds region-averaged HbO/HbR; the source's description is quoted in GeneratedBy and README.
+  - README rewritten from the source; placeholder channel labels documented.
 1.0.0 2026-11-27
   - Prepared clean BIDS release via nemar-digestion-framework (CC-BY-4.0, verified ethics, privacy-sanitized).

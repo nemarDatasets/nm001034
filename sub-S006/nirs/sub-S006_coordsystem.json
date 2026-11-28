@@ -1,5 +1,5 @@
 {
   "NIRSCoordinateSystem": "Other",
   "NIRSCoordinateUnits": "n/a",
-  "NIRSCoordinateSystemDescription": "The source file stores no optode positions; optodes.tsv coordinates are n/a."
+  "NIRSCoordinateSystemDescription": "The release holds region averages with no optode information; optodes.tsv coordinates are n/a and S1/D1 (Pre-SMA) and S2/D2 (SMA Proper) are placeholder labels."
 }
