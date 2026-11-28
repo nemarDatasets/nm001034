@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Fractal-HKB-Code-and-Data",
-  "description": "This dataset is a BIDS-NIRS (SNIRF) conversion of region-averaged oxygenated and deoxygenated hemoglobin time series from the supplementary motor area (Pre-SMA and SMA proper). It contains 120 recordings from 15 participants across 8 conditions, defined by initial phase (AP/IP) and metronome noise type (brown, isochronous, pink, white). The data accompany a study of bimanual coordination and state transitions, and were converted from a public figshare release without added signal processing.",
+  "description": "A BIDS-NIRS (SNIRF) conversion of a public figshare release containing region-averaged oxygenated and deoxygenated hemoglobin time series from the pre-supplementary motor area and SMA proper. It comprises 120 recordings from 15 participants across 8 conditions, crossing initial phase (AP/IP) with metronome noise type (brown, isochronous, pink, white), recorded during bimanual coordination. The data are released as a derivative of the original table, with no additional signal processing.",
+  "methods_description": "Region-averaged HbO and HbR concentration time series (about 10.17 Hz, 100-160 s per recording) were taken from the released table all_hemoglobin_data.csv, split by participant, phase and noise condition, and written to SNIRF. Events mark baseline, eight frequency epochs and post-rest. Wavelengths, optode layout and units are not given by the source.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -25,7 +26,7 @@
       "term": "pink noise"
     },
     {
-      "term": "state transitions"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -69,6 +70,5 @@
     ".tsv",
     ".yml"
   ],
-  "methods_description": "Hemoglobin concentration time series (HbO/HbR) were averaged across channels within two regions of interest (Pre-SMA and SMA proper) at about 10.17 Hz, with each recording lasting roughly 100 to 160 s. Events mark baseline, eight frequency epochs, and post-rest. The original processing steps are not described in the release; the table was split by participant, phase, and noise condition and written to SNIRF.",
-  "source_hash": "e12a152c7e044fff2137b8fe5ce902b8d33c76249718f12b8c3030e28cca86ab"
+  "source_hash": "2e8ba67c5210652cf4e95aea3a5500968e75c0279ad82b5276df06fc5ce2feab"
 }
