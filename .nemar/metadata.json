@@ -1,9 +1,33 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Fractal-HKB-Code-and-Data",
+  "description": "This dataset is a BIDS-NIRS (SNIRF) conversion of region-averaged oxygenated and deoxygenated hemoglobin time series from the supplementary motor area (Pre-SMA and SMA proper). It contains 120 recordings from 15 participants across 8 conditions, defined by initial phase (AP/IP) and metronome noise type (brown, isochronous, pink, white). The data accompany a study of bimanual coordination and state transitions, and were converted from a public figshare release without added signal processing.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Kolby Brink": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "hemoglobin"
+    },
+    {
+      "term": "supplementary motor area"
+    },
+    {
+      "term": "bimanual coordination"
+    },
+    {
+      "term": "pink noise"
+    },
+    {
+      "term": "state transitions"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.24986436.v1",
@@ -31,14 +55,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Fractal-HKB-Code-and-Data",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "407 KB (5 files)"
   ],
@@ -48,26 +69,6 @@
     ".tsv",
     ".yml"
   ],
-  "description": "A BIDS-formatted functional near-infrared spectroscopy (fNIRS) dataset with accompanying code and data from a study of bimanual coordination using fractal (pink noise) timing cues. It was converted from the original figshare release for open sharing on NEMAR. The associated publication reports that pink noise promotes sooner state transitions during bimanual coordination.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "bimanual coordination"
-    },
-    {
-      "term": "pink noise"
-    },
-    {
-      "term": "fractal timing"
-    },
-    {
-      "term": "state transitions"
-    },
-    {
-      "term": "motor control"
-    }
-  ],
-  "source_hash": "3f8a34aec35847bb43b8b3ac4294691bdaef1204f9dc5802d6b1aec29115ab0d"
+  "methods_description": "Hemoglobin concentration time series (HbO/HbR) were averaged across channels within two regions of interest (Pre-SMA and SMA proper) at about 10.17 Hz, with each recording lasting roughly 100 to 160 s. Events mark baseline, eight frequency epochs, and post-rest. The original processing steps are not described in the release; the table was split by participant, phase, and noise condition and written to SNIRF.",
+  "source_hash": "e12a152c7e044fff2137b8fe5ce902b8d33c76249718f12b8c3030e28cca86ab"
 }
