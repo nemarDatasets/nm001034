@@ -12,6 +12,17 @@ NEMAR BIDS-NIRS copy of a public data release (figshare 24986436), converted to 
 - From the figshare record: "Pre SMA (hbo): Oxygenated hemoglobin data in the anterior supplementary motor area (channels in ROI averaged together)"; the other three columns are described the same way (Pre SMA hbr, SMA Proper hbo, SMA Proper hbr).
 - The record does not describe how the concentrations were computed (filtering, motion correction, conversion). The paper notes that for its figures the average of the first ~8 to 10 s before the trial was subtracted; the released columns are not baseline-subtracted by this copy.
 
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: The study received approval from the Institutional Review Board at the University of Nebraska Medical Center, and all participants provided written informed consent before participation. (Brink et al. 2024, PNAS, doi:10.1073/pnas.2400687121; Europe PMC PMC11294992).
+
+
+## At a glance
+
+- 15 participant(s); 120 SNIRF recording(s); task(s): apbrown, apiso, appink, apwhite, ipbrown, ipiso, ippink, ipwhite; sampling 10.1725 Hz (conversion is signal-identical; details in Conversion below).
+
 ## Contents of this copy
 
 - 120 recordings from 15 participant IDs (S001...): one per participant and condition (8 conditions = initial phase AP/IP x metronome noise BROWN/ISO/PINK/WHITE), each about 100 to 160 s at about 10.17 Hz.
@@ -23,6 +34,11 @@ NEMAR BIDS-NIRS copy of a public data release (figshare 24986436), converted to 
 - Four signals per recording: Pre-SMA HbO, Pre-SMA HbR, SMA-Proper HbO, SMA-Proper HbR. Each is an average over several channels of a region, so there is no source-detector pair. They are written as S1_D1 (Pre-SMA) and S2_D2 (SMA Proper); S<k>/D<k> are placeholder labels, not physical optodes, and the optode counts in the sidecars (2/2) count placeholders.
 - optodes.tsv coordinates are n/a.
 - Units: not stated by the release; channels.tsv units are n/a.
+
+
+## Citation and contact
+
+Kolby Brink. "Fractal-HKB-Code-and-Data". https://doi.org/10.6084/m9.figshare.24986436. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source and licence
 

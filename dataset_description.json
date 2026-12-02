@@ -3,7 +3,7 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "Authors": [
     "Kolby Brink"
   ],
@@ -17,7 +17,7 @@
   "SourceDatasets": [
     {
       "URL": "https://doi.org/10.6084/m9.figshare.24986436",
-      "DOI": "doi:10.6084/m9.figshare.24986436.v1"
+      "DOI": "10.6084/m9.figshare.24986436.v1"
     }
   ],
   "HowToAcknowledge": "Please cite the figshare release (doi:10.6084/m9.figshare.24986436.v1) and the associated paper (doi:10.1073/pnas.2400687121).",
