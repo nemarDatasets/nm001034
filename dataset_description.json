@@ -17,7 +17,8 @@
   "SourceDatasets": [
     {
       "URL": "https://doi.org/10.6084/m9.figshare.24986436",
-      "DOI": "10.6084/m9.figshare.24986436.v1"
+      "DOI": "10.6084/m9.figshare.24986436.v1",
+      "Version": "1"
     }
   ],
   "HowToAcknowledge": "Please cite the figshare release (doi:10.6084/m9.figshare.24986436.v1) and the associated paper (doi:10.1073/pnas.2400687121).",

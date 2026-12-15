@@ -21,7 +21,7 @@ NEMAR BIDS-NIRS copy of a public data release (figshare 24986436), converted to 
 
 ## At a glance
 
-- 15 participant(s); 120 SNIRF recording(s); task(s): apbrown, apiso, appink, apwhite, ipbrown, ipiso, ippink, ipwhite; sampling 10.1725 Hz (conversion is signal-identical; details in Conversion below).
+- 15 participant(s); 120 SNIRF recording(s); task(s): apbrown, apiso, appink, apwhite, ipbrown, ipiso, ippink, ipwhite; sampling 10.1725 Hz (conversion is converted from upstream recordings; details in Conversion below).
 
 ## Contents of this copy
 
@@ -38,7 +38,7 @@ NEMAR BIDS-NIRS copy of a public data release (figshare 24986436), converted to 
 
 ## Citation and contact
 
-Kolby Brink. "Fractal-HKB-Code-and-Data". https://doi.org/10.6084/m9.figshare.24986436. This deposit is a signal-identical BIDS conversion of that release.
+Kolby Brink. "Fractal-HKB-Code-and-Data". https://doi.org/10.6084/m9.figshare.24986436. This deposit is a converted from upstream recordings BIDS conversion of that release.
 
 ## Source and licence
 
