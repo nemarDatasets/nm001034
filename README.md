@@ -21,7 +21,7 @@ NEMAR BIDS-NIRS copy of a public data release (figshare 24986436), converted to 
 
 ## At a glance
 
-- 15 participant(s); 120 SNIRF recording(s); task(s): apbrown, apiso, appink, apwhite, ipbrown, ipiso, ippink, ipwhite; sampling 10.1725 Hz (conversion is converted from upstream recordings; details in Conversion below).
+- 15 participant(s); 120 SNIRF recording(s); task(s): apbrown, apiso, appink, apwhite, ipbrown, ipiso, ippink, ipwhite; sampling 10.1725 Hz (converted from the upstream release table, not raw recordings; details in Conversion notes below).
 
 ## Contents of this copy
 
@@ -58,6 +58,7 @@ Kolby Brink. "Fractal-HKB-Code-and-Data". https://doi.org/10.6084/m9.figshare.24
 
 - The table was split by ID, Phase and Noise and written to SNIRF as processed HbO/HbR (dataType 99999); values are unchanged.
 - Acquisition dates are not kept (SNIRF MeasurementDate is the placeholder 1900-01-01).
+
 ## SNIRF container notes
 - `/nirs/probe/wavelengths` holds `[0, 0]`. The source does not state the wavelengths. The two zeros are a placeholder, not acquisition values; they are present only because some readers (for example `mne.io.read_raw_snirf`) require the field before they open a file of concentrations.
 - Optode positions are not given by the source and are stored as NaN in the SNIRF probe.
@@ -69,9 +70,27 @@ This NEMAR release converts only the fNIRS modality (`all_hemoglobin_data.csv`: 
 
 ## File layout
 
+Top level:
+
 - `dataset_description.json`: BIDS dataset metadata, source citation, license, and ethics approval.
 - `README.md`: dataset overview, converted subset scope, conversion notes, ethics, and file layout.
 - `CHANGES`: release version history.
 - `LICENSE`: CC-BY-4.0 license text.
-- `participants.tsv`: participant list (15 participants).
-- `sub-*/nirs/`: 120 SNIRF recordings (`*_nirs.snirf`, `*_nirs.json`, `*_channels.tsv`, `*_optodes.tsv`).
+- `participants.tsv`: participant list (15 participants, `participant_id` column).
+- `.bidsignore`: lists `code/`, `sourcedata/`, `derivatives/`, `.nemar/` and `.github/` as non-BIDS paths (none of them is present in this copy).
+- `.gitattributes`: git-annex attribute rules for text and metadata files.
+- `.gitignore`: ignores `.nemar/`.
+- `.nemar/metadata.json`: NEMAR platform metadata (title, description, formats, related identifiers).
+- `.github/workflows/`: `bids-validation.yml`, `pr-merge.yml`, `version-check.yml` (NEMAR CI dispatch workflows).
+
+Per participant (`sub-S001` ... `sub-S020`, 15 directories, no `ses-*` level), in `sub-*/nirs/`:
+
+- `sub-*_coordsystem.json`: one per participant (15 files); NIRS coordinate system is `Other`, units `n/a`.
+- `sub-*_optodes.tsv`: one per participant (15 files); placeholder S1, S2 (sources) and D1, D2 (detectors), coordinates `n/a`.
+- `sub-*_task-<task>_nirs.snirf`: one SNIRF recording per task (120 files).
+- `sub-*_task-<task>_nirs.json`: NIRS sidecar per recording (120 files).
+- `sub-*_task-<task>_channels.tsv`: four channels per recording (120 files).
+- `sub-*_task-<task>_events.tsv`: epoch events per recording (120 files).
+- `sub-*_task-<task>_events.json`: event column descriptions per recording (120 files).
+
+Not present in this copy: `derivatives/`, `sourcedata/`, `code/`, any `ses-*` directory, and `sub-*/sub-*_scans.tsv`.
