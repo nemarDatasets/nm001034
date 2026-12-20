@@ -1,9 +1,9 @@
 {
-  "Name": "Fractal-HKB-Code-and-Data",
+  "Name": "fNIRS During Bimanual Coordination (Fractal HKB Study)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "Authors": [
     "Kolby Brink"
   ],
@@ -16,12 +16,12 @@
   ],
   "SourceDatasets": [
     {
-      "URL": "https://doi.org/10.6084/m9.figshare.24986436",
+      "URL": "https://figshare.com/articles/dataset/Fractal-HKB-Code-and-Data/24986436/1",
       "DOI": "10.6084/m9.figshare.24986436.v1",
       "Version": "1"
     }
   ],
-  "HowToAcknowledge": "Please cite the figshare release (doi:10.6084/m9.figshare.24986436.v1) and the associated paper (doi:10.1073/pnas.2400687121).",
+  "HowToAcknowledge": "Please cite Kolby Brink, \"Fractal-HKB-Code-and-Data\" (Figshare, https://doi.org/10.6084/m9.figshare.24986436.v1) and Brink et al., PNAS 2024 (https://doi.org/10.1073/pnas.2400687121).",
   "GeneratedBy": [
     {
       "Name": "Depositor processing (as released)",

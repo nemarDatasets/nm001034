@@ -1,4 +1,4 @@
-# Fractal-HKB-Code-and-Data
+# fNIRS During Bimanual Coordination (Fractal HKB Study)
 
 NEMAR BIDS-NIRS copy of a public data release (figshare 24986436), converted to SNIRF. Please cite the original release and paper.
 
@@ -15,7 +15,7 @@ NEMAR BIDS-NIRS copy of a public data release (figshare 24986436), converted to 
 
 ## Licence and ethics status (2026-12-01)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0. Matches the CC-BY-4.0 license on the Figshare source record (see `LICENSE`).
 - Ethics approvals recorded in dataset_description.json: The study received approval from the Institutional Review Board at the University of Nebraska Medical Center, and all participants provided written informed consent before participation. (Brink et al. 2024, PNAS, doi:10.1073/pnas.2400687121; Europe PMC PMC11294992).
 
 
@@ -38,11 +38,11 @@ NEMAR BIDS-NIRS copy of a public data release (figshare 24986436), converted to 
 
 ## Citation and contact
 
-Kolby Brink. "Fractal-HKB-Code-and-Data". https://doi.org/10.6084/m9.figshare.24986436. This deposit is a converted from upstream recordings BIDS conversion of that release.
+Kolby Brink. "Fractal-HKB-Code-and-Data". https://doi.org/10.6084/m9.figshare.24986436.v1 (Figshare v1). This deposit is a NIRS-only BIDS conversion of `all_hemoglobin_data.csv` from that release.
 
 ## Source and licence
 
-- Repository: figshare, https://doi.org/10.6084/m9.figshare.24986436 ("Fractal-HKB-Code-and-Data"), creator Kolby Brink
+- Repository: Figshare, https://doi.org/10.6084/m9.figshare.24986436.v1 ("Fractal-HKB-Code-and-Data"), creator Kolby Brink
 - Licence stated by figshare: CC BY 4.0
 - Associated paper: doi:10.1073/pnas.2400687121
 
@@ -62,3 +62,16 @@ Kolby Brink. "Fractal-HKB-Code-and-Data". https://doi.org/10.6084/m9.figshare.24
 - `/nirs/probe/wavelengths` holds `[0, 0]`. The source does not state the wavelengths. The two zeros are a placeholder, not acquisition values; they are present only because some readers (for example `mne.io.read_raw_snirf`) require the field before they open a file of concentrations.
 - Optode positions are not given by the source and are stored as NaN in the SNIRF probe.
 - All 120 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
+
+## Scope of this converted subset
+
+This NEMAR release converts only the fNIRS modality (`all_hemoglobin_data.csv`: 15 participants, 120 SNIRF runs, 4 ROI-averaged HbO/HbR signals at 10.1725 Hz) from the upstream Figshare v1 package `"Fractal-HKB-Code-and-Data"` (`10.6084/m9.figshare.24986436.v1`). The upstream hand kinematics table (`All_Hand_Position_Data.csv`), simulated data (`simulated_data.csv`), and R analysis scripts (`hemoglobin_graphs_and_analyses.R`, `kinematic_data_graphs_and_analyses.R`) are not included in this BIDS-NIRS tree and remain available at the Figshare source DOI.
+
+## File layout
+
+- `dataset_description.json`: BIDS dataset metadata, source citation, license, and ethics approval.
+- `README.md`: dataset overview, converted subset scope, conversion notes, ethics, and file layout.
+- `CHANGES`: release version history.
+- `LICENSE`: CC-BY-4.0 license text.
+- `participants.tsv`: participant list (15 participants).
+- `sub-*/nirs/`: 120 SNIRF recordings (`*_nirs.snirf`, `*_nirs.json`, `*_channels.tsv`, `*_optodes.tsv`).

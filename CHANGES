@@ -1,16 +1,20 @@
-1.0.3 2026-12-02
+1.0.4	2026-12-20
+  - Replaced Name with descriptive title "fNIRS During Bimanual Coordination (Fractal HKB Study)" while retaining original Figshare title "Fractal-HKB-Code-and-Data" and exact DOI 10.6084/m9.figshare.24986436.v1 in citations.
+  - Clarified NIRS-only converted subset and omitted upstream files in README.md, removed stale unconfirmed-license boilerplate, added File layout section and official CC-BY-4.0 LICENSE file, and bumped Version to 1.0.4.
+
+1.0.3	2026-12-02
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: README citation section.
   - Enrichment: README licence/ethics status.
   - Enrichment: README at-a-glance.
   - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
 
-1.0.2 2026-11-28
+1.0.2	2026-11-28
   - SNIRF files: probe/wavelengths set to the placeholder [0, 0] (the source states no wavelengths) so that readers which require the field can open the files.
   - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
   - No data value was changed; README and *_nirs.json sidecars document the above.
-1.0.1 2026-11-28
+1.0.1	2026-11-28
   - DatasetType set to derivative: the release holds region-averaged HbO/HbR; the source's description is quoted in GeneratedBy and README.
   - README rewritten from the source; placeholder channel labels documented.
-1.0.0 2026-11-27
+1.0.0	2026-11-27
   - Prepared clean BIDS release via nemar-digestion-framework (CC-BY-4.0, verified ethics, privacy-sanitized).
