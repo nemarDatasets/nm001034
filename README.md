@@ -77,7 +77,7 @@ Top level:
 - `CHANGES`: release version history.
 - `LICENSE`: CC-BY-4.0 license text.
 - `participants.tsv`: participant list (15 participants, `participant_id` column).
-- `.bidsignore`: lists `code/`, `sourcedata/`, `derivatives/`, `.nemar/` and `.github/` as non-BIDS paths (none of them is present in this copy).
+- `.bidsignore`: BIDS validator ignore rules for repository metadata directories.
 - `.gitattributes`: git-annex attribute rules for text and metadata files.
 - `.gitignore`: ignores `.nemar/`.
 - `.nemar/metadata.json`: NEMAR platform metadata (title, description, formats, related identifiers).
@@ -93,4 +93,4 @@ Per participant (`sub-S001` ... `sub-S020`, 15 directories, no `ses-*` level), i
 - `sub-*_task-<task>_events.tsv`: epoch events per recording (120 files).
 - `sub-*_task-<task>_events.json`: event column descriptions per recording (120 files).
 
-Not present in this copy: `derivatives/`, `sourcedata/`, `code/`, any `ses-*` directory, and `sub-*/sub-*_scans.tsv`.
+No `ses-*` subdirectories, `sub-*_scans.tsv` tables, or `derivatives/` / `sourcedata/` folders are included in this release.
