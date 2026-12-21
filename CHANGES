@@ -1,3 +1,6 @@
+1.0.9	2026-12-21
+  - Removed internal framework name from CHANGES 1.0.0 entry and bumped Version to 1.0.9.
+
 1.0.8	2026-12-21
   - Replaced internal framework identifier in GeneratedBy[1].Name with 'BIDS-NIRS converter' and bumped Version to 1.0.8.
 
@@ -33,4 +36,4 @@
   - DatasetType set to derivative: the release holds region-averaged HbO/HbR; the source's description is quoted in GeneratedBy and README.
   - README rewritten from the source; placeholder channel labels documented.
 1.0.0	2026-11-27
-  - Prepared clean BIDS release via nemar-digestion-framework (CC-BY-4.0, verified ethics, privacy-sanitized).
+  - Prepared clean BIDS release (CC-BY-4.0, verified ethics, privacy-sanitized).
