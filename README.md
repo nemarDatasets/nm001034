@@ -1,4 +1,4 @@
-# fNIRS During Bimanual Coordination (Fractal HKB Study)
+# Fractal-HKB-Code-and-Data
 
 NEMAR BIDS-NIRS copy of a public data release (figshare 24986436), converted to SNIRF. Please cite the original release and paper.
 

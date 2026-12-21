@@ -1,9 +1,9 @@
 {
-  "Name": "fNIRS During Bimanual Coordination (Fractal HKB Study)",
+  "Name": "Fractal-HKB-Code-and-Data",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
-  "Version": "1.0.6",
+  "Version": "1.0.7",
   "Authors": [
     "Kolby Brink"
   ],
