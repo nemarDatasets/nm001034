@@ -31,5 +31,6 @@
       "Name": "BIDS-NIRS converter",
       "Description": "Conversion of the public release to BIDS-NIRS (SNIRF) for a NEMAR BIDS release; no signal processing added."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001034"
 }
