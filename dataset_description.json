@@ -3,7 +3,7 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
-  "Version": "1.0.7",
+  "Version": "1.0.8",
   "Authors": [
     "Kolby Brink"
   ],
@@ -28,7 +28,7 @@
       "Description": "Hemoglobin time series as released in all_hemoglobin_data.csv; this copy converts the released table, not a raw recording. The figshare record describes the columns as 'Pre SMA (hbo): Oxygenated hemoglobin data in the anterior supplementary motor area (channels in ROI averaged together)' (and likewise for Pre SMA (hbr), SMA Proper (hbo), SMA Proper (hbr)). The steps from light intensity to these region averages are not described in the figshare record; the associated paper (doi:10.1073/pnas.2400687121) is the reference for the methods."
     },
     {
-      "Name": "nemar-digestion-framework fNIRS converter",
+      "Name": "BIDS-NIRS converter",
       "Description": "Conversion of the public release to BIDS-NIRS (SNIRF) for a NEMAR BIDS release; no signal processing added."
     }
   ]

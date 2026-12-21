@@ -1,3 +1,6 @@
+1.0.8	2026-12-21
+  - Replaced internal framework identifier in GeneratedBy[1].Name with 'BIDS-NIRS converter' and bumped Version to 1.0.8.
+
 1.0.7	2026-12-20
   - Aligned dataset Name, README.md H1, and .nemar/metadata.json title verbatim to upstream Figshare title 'Fractal-HKB-Code-and-Data' and bumped Version to 1.0.7.
 
